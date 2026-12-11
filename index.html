@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CPL de Autopeças de Atibaia e Região</title>
+  <meta name="description" content="A Cadeia Produtiva Local de Autopeças reúne indústrias, fornecedores, poder público e ensino de Atibaia e região. Conheça os cinco elos e participe.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="CPL de Autopeças de Atibaia e Região">
+  <meta property="og:description" content="Ninguém faz um carro sozinho. Conheça a Cadeia Produtiva Local de Autopeças de Atibaia e região.">
+  <meta property="og:url" content="https://revelarock.github.io/cpl-autopecas-atibaia/">
+  <meta property="og:image" content="https://revelarock.github.io/cpl-autopecas-atibaia/assets/img/compartilhar.jpg">
+  <meta name="theme-color" content="#0a4fc2">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fontes/archivo.woff2" crossorigin>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<!-- Símbolo e logotipo redesenhados em vetor a partir da arte da CPL -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <clipPath id="meia"><path d="M0-40H273.5V400H0Z"/></clipPath>
+  <symbol id="simbolo" viewBox="0 0 382 342">
+    <g fill="none" stroke-width="31">
+      <path class="m-azul" d="M101 147 175.5 190V276L101 319 26.5 276V190Z"/>
+      <path class="m-vao" stroke-width="49" d="M199 18 273.5 61V147L199 190 124.500 147V61Z"/>
+      <path class="m-vao" stroke-width="49" d="M273.5 147 199 190V276L273.5 319"/>
+      <path class="m-preto" d="M273.5 147 348 190V276L273.5 319 199 276V190Z"/>
+      <path class="m-azul" clip-path="url(#meia)" d="M273.5 147 348 190V276L273.5 319 199 276V190Z"/>
+      <path class="m-azul" d="M199 18 273.5 61V147L199 190 124.500 147V61Z"/>
+    </g>
+  </symbol>
+  <symbol id="letras" viewBox="0 0 670 232">
+    <path class="m-azul" d="M228 1H116A115 115 0 0 0 116 231H228V173H124A57 57 0 0 1 124 59H228Z"/>
+    <path class="m-preto" fill-rule="evenodd" d="M250 1H389Q470 1 470 83T389 165H317V231H250ZM317 55V112H382Q406 112 406 83.500T382 55Z"/>
+    <path class="m-preto" d="M482 1H550V165H668V231H482Z"/>
+  </symbol>
+</svg>
+
+<a class="pular" href="#cpl">Pular a abertura</a>
+
+<header class="topo" id="topo">
+  <a href="#inicio" class="marca" aria-label="CPL de Autopeças, início">
+    <svg class="marca-simbolo" aria-hidden="true"><use href="#simbolo"/></svg>
+    <svg class="marca-letras" aria-hidden="true"><use href="#letras"/></svg>
+    <span class="marca-nome">de Autopeças</span>
+  </a>
+  <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Principal">
+    <a href="#cpl">O que é</a>
+    <a href="#elos">Os cinco elos</a>
+    <a href="#negocios">Negócios</a>
+    <a href="#governanca">Quem conduz</a>
+    <a href="#trajetoria">Trajetória</a>
+    <a href="#participar" class="botao botao--menu">Participar</a>
+  </nav>
+</header>
+
+<!-- FUNDO: a fábrica em corte desce junto com a rolagem. Com vídeo do Google Flow, o canvas assume (config.js > fundo). -->
+<div class="fundo" aria-hidden="true">
+  <div class="fundo-torre">
+    <img src="assets/img/fabrica-1.webp" alt="" width="1800" height="1652">
+    <img src="assets/img/fabrica-2.webp" alt="" width="1800" height="1652">
+    <img src="assets/img/fabrica-3.webp" alt="" width="1800" height="1652">
+    <img src="assets/img/fabrica-4.webp" alt="" width="1800" height="1652">
+  </div>
+  <canvas class="fundo-video" hidden></canvas>
+</div>
+
+<main>
+
+  <!-- ── ABERTURA ─────────────────────────────────────────────────────── -->
+  <section id="inicio" class="cine" aria-label="Abertura">
+    <div class="cine-palco">
+      <canvas class="cine-canvas" role="img" aria-label="Conjunto de freio a disco que se separa em rolamento, cubo, disco, pinça e porcas, e depois volta a ser uma peça só."></canvas>
+
+      <div class="momento momento--1" data-de="0" data-ate=".2">
+        <h1>Ninguém faz um carro sozinho.</h1>
+        <p>A CPL de Autopeças junta as indústrias de Atibaia e região com quem fornece para elas.</p>
+      </div>
+
+      <div class="momento momento--2" data-de=".4" data-ate=".76">
+        <p>Um freio passa por forja, fundição, usinagem, retífica e montagem. É trabalho de muita empresa.</p>
+      </div>
+
+      <svg class="fios" aria-hidden="true"></svg>
+      <ol class="etiquetas" data-de=".42" data-ate=".74">
+        <li data-peca="rolamento"><b>1</b><span><strong>Rolamento</strong>retífica e esferas</span></li>
+        <li data-peca="cubo"><b>2</b><span><strong>Cubo de roda</strong>forja e usinagem</span></li>
+        <li data-peca="disco"><b>3</b><span><strong>Disco ventilado</strong>fundição e torneamento</span></li>
+        <li data-peca="pinca"><b>4</b><span><strong>Pinça e pastilhas</strong>fundição e pintura</span></li>
+        <li data-peca="porcas"><b>5</b><span><strong>Porcas</strong>conformação a frio</span></li>
+      </ol>
+
+      <div class="momento momento--3" data-de=".9" data-ate="1">
+        <p class="grande">Juntos, movemos a indústria.</p>
+        <div class="acoes">
+          <a class="botao botao--claro" href="#participar">Quero participar</a>
+          <a class="elo-texto" href="#elos">Ver os cinco elos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="janela" data-andar="0"><p><strong>Cobertura</strong>energia solar e manutenção programada</p></div>
+
+  <!-- ── O QUE É ──────────────────────────────────────────────────────── -->
+  <section id="cpl" class="oque" data-andar="1">
+    <div class="oque-texto">
+      <h2>Vizinhos de galpão, sócios no resultado</h2>
+      <p class="abre">CPL é a sigla de Cadeia Produtiva Local: micro, pequenas e médias empresas do mesmo setor, na mesma região, que cooperam entre si e com entidades públicas e privadas.</p>
+      <p>Em Atibaia, o setor é o de autopeças. A cadeia tem governança própria e apoio da Prefeitura da Estância de Atibaia. O reconhecimento vem do programa SP Produz, da Secretaria de Desenvolvimento Econômico do Estado de São Paulo.</p>
+    </div>
+    <div class="nivel">
+      <p class="nivel-titulo" id="nivel-t">Onde a CPL está na escala do Estado</p>
+      <ol aria-labelledby="nivel-t">
+        <li class="feito"><svg viewBox="0 0 100 112" aria-hidden="true"><path d="M50 4 95 30V82L50 108 5 82V30Z"/></svg><span>Aglomerado Produtivo</span></li>
+        <li class="aqui" aria-current="step"><svg viewBox="0 0 100 112" aria-hidden="true"><path d="M50 4 95 30V82L50 108 5 82V30Z"/></svg><span>Em Desenvolvimento<em>Atibaia, desde 2025</em></span></li>
+        <li><svg viewBox="0 0 100 112" aria-hidden="true"><path d="M50 4 95 30V82L50 108 5 82V30Z"/></svg><span>Consolidada</span></li>
+        <li><svg viewBox="0 0 100 112" aria-hidden="true"><path d="M50 4 95 30V82L50 108 5 82V30Z"/></svg><span>Madura</span></li>
+      </ol>
+      <p class="nota">Quanto mais alto o nível, maior o apoio que a cadeia pode pleitear nos editais de fomento.</p>
+    </div>
+  </section>
+
+  <div class="janela" data-andar="1"><p><strong>Engenharia</strong>a peça nasce no modelo digital</p></div>
+
+  <!-- ── PESO DO SETOR ────────────────────────────────────────────────── -->
+  <section class="peso" aria-labelledby="peso-t">
+    <div class="colmeia" role="img" aria-label="De cada 200 empregos da indústria de Atibaia, 37 estão em autopeças."></div>
+    <div class="peso-texto">
+      <h2 id="peso-t"><span class="cifra">18,5%</span> dos empregos da indústria de Atibaia estão em autopeças</h2>
+      <p>No quadro, cada porca vale meio por cento. As azuis são do setor.</p>
+      <dl>
+        <div><dt>Salário médio real no setor</dt><dd>R$ 6.009</dd></div>
+        <div><dt>Faturamento anual do segmento na cidade</dt><dd>cerca de R$ 6 bilhões</dd></div>
+      </dl>
+      <p class="nota">Emprego e salário: RAIS 2023. Dados divulgados pela <a href="https://www.atibaia.sp.gov.br/noticias/desenvolvimento-economico/prefeitura-e-sebrae-reunem-60-grandes-e-medias-empresas-do-segmento-de-autopecas-no-encadear-summit-cpl-autopecas-atibaia" target="_blank" rel="noopener">Prefeitura de Atibaia</a>.</p>
+    </div>
+  </section>
+
+  <div class="janela" data-andar="2"><p><strong>Célula robotizada</strong>robôs e operadores na mesma linha</p></div>
+
+  <!-- ── CINCO ELOS ───────────────────────────────────────────────────── -->
+  <section id="elos" class="elos">
+    <div class="elos-palco">
+      <div class="elos-cabeca">
+        <h2>Cinco elos na mesma linha</h2>
+        <p>Cada empresa da CPL entra em um elo. O trabalho é fazer um conversar com o outro.</p>
+      </div>
+      <div class="esteira" tabindex="0" role="region" aria-label="Linha com os cinco elos da cadeia">
+        <div class="esteira-trilho">
+          <img src="assets/img/esteira.webp" width="6000" height="1100" alt="Esteira com barras e bobina de aço, rolamentos e porcas, um freio montado, caixas fechadas e um palete pronto para embarque.">
+          <ol>
+            <li style="--x:10%"><h3><b>1</b> Insumos</h3><p>Aço em barra e bobina, resina, tinta, embalagem. Quem vende matéria-prima para a linha rodar.</p></li>
+            <li style="--x:30%"><h3><b>2</b> Componentes</h3><p>Usinagem, estampo, injeção, fixação. Quem transforma o insumo em peça.</p></li>
+            <li style="--x:50%"><h3><b>3</b> Transformação industrial</h3><p>As indústrias que montam sistemas e conjuntos. São clientes dos dois primeiros elos.</p></li>
+            <li style="--x:70%"><h3><b>4</b> Comercialização</h3><p>Quem leva o produto ao mercado, da montadora ao balcão da reposição.</p></li>
+            <li style="--x:90%"><h3><b>5</b> Distribuição</h3><p>Transporte, armazém e logística para a produção sair da cidade.</p></li>
+          </ol>
+        </div>
+      </div>
+      <p class="elos-pe">Pesquisa, desenvolvimento e inovação atravessam os cinco, com a participação das instituições de ensino.</p>
+    </div>
+  </section>
+
+  <div class="janela" data-andar="3"><p><strong>Usinagem CNC</strong>máquina conectada, operador no comando</p></div>
+
+  <!-- ── NEGÓCIOS ─────────────────────────────────────────────────────── -->
+  <section id="negocios" class="negocios">
+    <div class="negocios-topo">
+      <h2>O que as grandes procuram por perto</h2>
+      <p>Nas rodadas de negócios, a indústria compradora diz antes o que precisa e o fornecedor local já chega com resposta. Estes foram os itens mais pedidos na chamada da rodada de agosto de 2025.</p>
+    </div>
+    <ul class="pedidos">
+      <li>Usinagem</li><li>Componentes metálicos</li><li>Componentes plásticos</li><li>Embalagens</li><li>Logística</li><li>Uniformes</li><li>Limpeza e escritório</li>
+    </ul>
+    <div class="lados">
+      <div>
+        <h3>Sua empresa fornece?</h3>
+        <p>Cadastre o que você faz e em qual elo está, para entrar no mapeamento da cadeia e ser chamado quando houver demanda compatível.</p>
+        <a class="botao" href="#participar" data-papel="Fornecedor">Cadastrar como fornecedor</a>
+      </div>
+      <div>
+        <h3>Sua empresa compra?</h3>
+        <p>Conte quais itens hoje vêm de longe. A CPL leva a demanda para quem pode atender daqui.</p>
+        <a class="botao botao--linha" href="#participar" data-papel="Comprador">Apresentar uma demanda</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="janela" data-andar="4"><p><strong>Metrologia</strong>cada medida registrada e rastreada</p></div>
+
+  <section class="depoimento" data-andar="4.3">
+    <figure class="fala">
+      <blockquote>“Dois dos nossos cinco principais fornecedores de material produtivo são pequenas empresas de Atibaia.”</blockquote>
+      <figcaption>Eduardo Macedo, gerente de compras da Grammer, no <a href="https://www.atibaia.sp.gov.br/noticias/desenvolvimento-economico/prefeitura-e-sebrae-reunem-60-grandes-e-medias-empresas-do-segmento-de-autopecas-no-encadear-summit-cpl-autopecas-atibaia" target="_blank" rel="noopener">Encadear Summit CPL Autopeças</a>, abril de 2025</figcaption>
+    </figure>
+  </section>
+
+  <!-- ── GOVERNANÇA ───────────────────────────────────────────────────── -->
+  <div class="janela janela--curta" data-andar="5"><p><strong>Sala de decisão</strong>gente que conhece o chão de fábrica</p></div>
+
+  <section id="governanca" class="gov" data-andar="5.1">
+    <div class="gov-texto">
+      <h2>Três cadeiras na mesma mesa</h2>
+      <p>O órgão colegiado da CPL foi aprovado em assembleia, em agosto de 2025. Empresas, setor público e instituições de ensino e pesquisa decidem juntos.</p>
+      <dl class="quem">
+        <div><dt>Instituto Constanta de Inovação</dt><dd>Faz a gestão da cadeia produtiva</dd></div>
+        <div><dt>Prefeitura da Estância de Atibaia</dt><dd>Apoio, pela Secretaria de Desenvolvimento Econômico</dd></div>
+        <div><dt>Sebrae-SP</dt><dd>Aproxima grandes compradores de pequenos fornecedores, com o Conexões Corporativas</dd></div>
+        <div><dt>Programa SP Produz</dt><dd>Reconhece a cadeia e abre os editais de fomento do Estado</dd></div>
+      </dl>
+    </div>
+    <svg class="gov-mesa" viewBox="0 0 560 520" role="img" aria-label="Três hexágonos encaixados: empresas, setor público, ensino e pesquisa.">
+      <clipPath id="meia2"><path d="M0 0H390V600H0Z"/></clipPath>
+      <g fill="none" stroke-width="40">
+        <path class="m-azul" d="M144 239 254 302.5V429.5L144 493 34 429.5V302.5Z"/>
+        <path class="m-vao" stroke-width="62" d="M280 25 390 88.5V215.5L280 279 170 215.5V88.5Z"/>
+        <path class="m-vao" stroke-width="62" d="M390 215.5 280 279V406L390 469.5"/>
+        <path class="m-preto" d="M390 215.5 500 279V406L390 469.5 280 406V279Z"/>
+        <path class="m-azul" clip-path="url(#meia2)" d="M390 215.5 500 279V406L390 469.5 280 406V279Z"/>
+        <path class="m-azul" d="M280 25 390 88.5V215.5L280 279 170 215.5V88.5Z"/>
+      </g>
+      <g class="gov-rotulos" text-anchor="middle">
+        <text x="280" y="160">Empresas</text>
+        <text x="144" y="373">Setor<tspan x="144" dy="26">público</tspan></text>
+        <text x="390" y="350">Ensino e<tspan x="390" dy="26">pesquisa</tspan></text>
+      </g>
+    </svg>
+  </section>
+
+  <div class="janela" data-andar="6"><p><strong>Armazém</strong>veículos autônomos e estoque em tempo real</p></div>
+
+  <!-- ── TRAJETÓRIA ───────────────────────────────────────────────────── -->
+  <section id="trajetoria" class="traj" data-andar="6.1">
+    <h2>Do primeiro reconhecimento ao plano de sete anos</h2>
+    <ol class="marcos">
+      <li><time datetime="2024">2024</time><p>O Estado reconhece a cadeia de autopeças de Atibaia.</p></li>
+      <li><time datetime="2025-04-29">29 de abril de 2025</time><p>O Encadear Summit reúne as 60 maiores empresas do segmento na cidade.</p></li>
+      <li><time datetime="2025-08-05">5 de agosto de 2025</time><p>Rodada de negócios no SEST SENAT e assembleia que formaliza a CPL e seu colegiado.</p></li>
+      <li><time datetime="2025-10">Outubro de 2025</time><p>Anunciada na 3ª Expo Industrial, a cadeia sobe para o nível Em Desenvolvimento.</p></li>
+      <li class="plano"><time>Plano de sete anos</time><p>Ações previstas em três prazos: dois, cinco e sete anos, com capacitação e parcerias para exportação.</p></li>
+    </ol>
+  </section>
+
+  <!-- ── O QUE UMA CPL CONSEGUE ───────────────────────────────────────── -->
+  <section class="exemplo">
+    <div class="exemplo-caso">
+      <h2>O que uma cadeia organizada consegue comprar</h2>
+      <p class="abre">Cajuru, na região de Ribeirão Preto, tem 25 mil habitantes e a outra CPL de autopeças do Estado.</p>
+      <p>Sessenta participantes, de fabricantes a oficinas, pleitearam juntos R$ 750 mil em edital. Com fresadora e torno, montaram uma ferramentaria coletiva e passaram a fazer ali moldes que antes vinham de fora, com frete e prazo de terceiros.</p>
+      <p class="nota">Caso publicado pela <a href="https://www.autodata.com.br/noticias/2026/07/15/cadeia-de-autopecas-de-cajuru-obtem-recurso-da-sp-produz-e-cria-ferramentaria/129753/" target="_blank" rel="noopener">AutoData</a>, julho de 2026.</p>
+    </div>
+    <div class="exemplo-lista">
+      <h3>O que o Estado pode fomentar em cadeias reconhecidas</h3>
+      <ul>
+        <li>Desenvolvimento regional</li><li>Fortalecimento da governança</li><li>Inovação tecnológica</li><li>Infraestrutura</li><li>Pesquisa e desenvolvimento</li><li>Capacitação e treinamento</li><li>Sustentabilidade ambiental</li>
+      </ul>
+      <p class="nota"><a href="https://www.al.sp.gov.br/repositorio/legislacao/decreto/2024/decreto-68648-25.06.2024.html" target="_blank" rel="noopener">Decreto estadual 68.648/2024</a>, artigo 7º.</p>
+    </div>
+  </section>
+
+  <div class="janela" data-andar="7"><p><strong>Expedição</strong>daqui para a estrada</p></div>
+
+  <!-- ── LOCALIZAÇÃO ──────────────────────────────────────────────────── -->
+  <section class="mapa" data-andar="7" aria-labelledby="mapa-t">
+    <div class="mapa-texto">
+      <h2 id="mapa-t">No cruzamento da Fernão Dias com a Dom Pedro I</h2>
+      <p>A peça que sai de Atibaia pega a <span class="junto">BR-381</span> para São Paulo ou Belo Horizonte, e a <span class="junto">SP-065</span> para Campinas, Viracopos ou o Vale do Paraíba.</p>
+    </div>
+    <svg class="mapa-vias" viewBox="0 0 1200 620" role="img" aria-label="Esquema das rodovias BR-381 e SP-065 se cruzando em Atibaia. Fora de escala.">
+      <g fill="none" stroke-linecap="butt">
+        <path class="via" d="M330 640C390 520 520 430 600 330S760 120 930 -20 1080 -330 1120 -600"/>
+        <path class="via-eixo" d="M330 640C390 520 520 430 600 330S760 120 930 -20 1080 -330 1120 -600"/>
+        <path class="via" d="M-20 190C180 200 380 290 600 330S980 420 1220 560"/>
+        <path class="via-eixo" d="M-20 190C180 200 380 290 600 330S980 420 1220 560"/>
+      </g>
+      <path class="no" d="M600 262 659 296V364L600 398 541 364V296Z"/>
+      <g class="mapa-nomes">
+        <text x="690" y="306" class="cidade">Atibaia</text>
+        <text x="420" y="586">São Paulo</text>
+        <text x="1180" y="92" text-anchor="end">Belo Horizonte</text>
+        <text x="30" y="160">Campinas e Viracopos</text>
+        <text x="1180" y="366" text-anchor="end">Vale do Paraíba</text>
+      </g>
+      <g class="placa"><rect x="745" y="130" width="112" height="40" rx="6"/><text x="801" y="157">BR-381</text></g>
+      <g class="placa"><rect x="232" y="218" width="112" height="40" rx="6"/><text x="288" y="245">SP-065</text></g>
+    </svg>
+  </section>
+
+  <!-- ── PARTICIPAR ───────────────────────────────────────────────────── -->
+  <section id="participar" class="participar">
+    <div class="participar-texto">
+      <h2>Falta a sua peça</h2>
+      <p>Indústria, oficina de usinagem, transportadora, escola técnica: se o seu trabalho encosta em autopeças e você está em Atibaia ou região, fale com a CPL.</p>
+      <p class="contatos" hidden></p>
+    </div>
+    <form class="form" novalidate>
+      <fieldset>
+        <legend>Você quer</legend>
+        <label><input type="radio" name="papel" value="Fornecedor" checked><span>Fornecer</span></label>
+        <label><input type="radio" name="papel" value="Comprador"><span>Comprar</span></label>
+        <label><input type="radio" name="papel" value="Instituição"><span>Apoiar</span></label>
+      </fieldset>
+      <div class="campo"><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required></div>
+      <div class="campo"><label for="f-emp">Empresa ou instituição</label><input id="f-emp" name="empresa" autocomplete="organization" required></div>
+      <div class="campo"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="campo"><label for="f-tel">Telefone com DDD</label><input id="f-tel" name="telefone" type="tel" autocomplete="tel" required></div>
+      <div class="campo campo--todo"><label for="f-elo">Elo da cadeia</label>
+        <select id="f-elo" name="elo"><option>Ainda não sei</option><option>Insumos</option><option>Componentes</option><option>Transformação industrial</option><option>Comercialização</option><option>Distribuição</option><option>Ensino e pesquisa</option></select></div>
+      <div class="campo campo--todo"><label for="f-msg">O que sua empresa faz ou procura</label><textarea id="f-msg" name="mensagem" rows="3"></textarea></div>
+      <input type="text" name="_honey" class="pote" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" class="botao botao--claro campo--todo">Enviar cadastro</button>
+      <p class="form-status campo--todo" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape-marca">
+    <svg class="marca-simbolo" aria-hidden="true"><use href="#simbolo"/></svg>
+    <svg class="marca-letras" aria-hidden="true"><use href="#letras"/></svg>
+    <p>Cadeia Produtiva Local de Autopeças<br>de Atibaia e Região</p>
+  </div>
+  <p>Apoio<br><strong>Prefeitura da Estância de Atibaia</strong><br>Secretaria de Desenvolvimento Econômico</p>
+  <p>Acompanhe<br><a href="https://www.linkedin.com/in/cpl-de-auto-pe%C3%A7as-de-atibaia-e-regi%C3%A3o-atibaia-96847540a/" target="_blank" rel="noopener">LinkedIn da CPL</a></p>
+  <p class="rodape-ano">© <span data-ano>2026</span> CPL de Autopeças de Atibaia e Região</p>
+</footer>
+
+<a class="whats" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp" hidden>
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.300 8.600 3.300 15.600c0 2.400.7 4.700 1.900 6.700L3 29l6.900-2.100c1.900 1 4 1.600 6.100 1.600 7 0 12.700-5.600 12.700-12.600S23 3 16 3Zm5.800 15.300c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.200-.2.2-.4.2-.7.1-.3-.2-1.300-.5-2.500-1.600-.9-.8-1.600-1.800-1.700-2.100-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.400c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.200 1.100-1.200 2.800s1.200 3.200 1.400 3.400c.2.2 2.400 3.600 5.700 5 .8.4 1.400.6 1.900.7.8.3 1.600.2 2.200.1.7-.1 1.900-.8 2.200-1.500.3-.7.3-1.400.2-1.500-.1-.2-.3-.3-.6-.4Z"/></svg>
+</a>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
