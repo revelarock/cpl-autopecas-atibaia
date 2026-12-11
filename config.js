@@ -13,10 +13,6 @@ window.SITE = {
     assunto: "Novo cadastro pelo site da CPL de Autopeças",
   },
 
-  // Fundo que desce com a rolagem. total: 0 usa a fábrica ilustrada.
-  // Com o vídeo do Google Flow fatiado (fonte/montar-flow.ps1), coloque aqui o total impresso pelo script.
-  fundo: { total: 0, src: "assets/frames/fundo/f_{n}.webp" },
-
   // Filme de abertura
   frames: {
     desktop: { total: 80, src: "assets/frames/desktop/f_{n}.webp", trilha: "assets/frames/desktop/trilha.json" },

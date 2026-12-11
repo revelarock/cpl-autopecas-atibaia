@@ -90,9 +90,9 @@
   });
 
   /* ── Fundo em descida: cada trecho da página tem um andar da fábrica ── */
-  const torre = $(".fundo-torre"), paradas = $$("[data-andar]"), F = S.fundo || {}, telao = $(".fundo-video");
-  const ANDARES = 7, fracao = (f) => (2.8 + 8 * f) / 63.2; // centro de cada andar dentro da imagem
-  let pontos = [], posF = -1, filme = [], ultF = -1;
+  const torre = $(".fundo-torre"), paradas = $$("[data-andar]"), andares = $$("video", torre);
+  const fracao = (f) => (450 + 744 * f) / 6108; // centro de cada andar dentro da torre (medidas de fonte/montar-descida.py)
+  let pontos = [], posF = -1, antes = 0;
   const mapear = () => { pontos = paradas.map((e) => { const r = e.getBoundingClientRect(); return [r.top + scrollY + r.height / 2, +e.dataset.andar]; }).sort((a, b) => a[0] - b[0]); };
   const andarEm = (y) => {
     if (y <= pontos[0][0]) return pontos[0][1];
@@ -101,23 +101,20 @@
   };
   function descer() {
     const alvo = andarEm(scrollY + innerHeight / 2);
-    if (posF < 0 || reduzir) posF = alvo; posF += (alvo - posF) * .1; if (Math.abs(alvo - posF) < .0005) posF = alvo;
-    if (F.total) return passarFilme(posF / ANDARES * (F.total - 1));
+    if (posF < 0 || reduzir) posF = alvo; const agora = performance.now(); posF += (alvo - posF) * (1 - Math.exp((antes - agora) / 160)); antes = agora; if (Math.abs(alvo - posF) < .0005) posF = alvo;
     const H = torre.offsetHeight, y = limitar(H * fracao(posF) - innerHeight / 2, 0, Math.max(0, H - innerHeight));
     torre.style.transform = `translate3d(0,${(-y).toFixed(1)}px,0)`;
   }
-  // Vídeo do Google Flow fatiado em quadros (ver google-flow.md). Só entra quando fundo.total > 0.
-  function passarFilme(f) {
-    const i = Math.round(f);
-    for (const d of [0, 1, 2, 3, -1, 4, 5, 6, 8, 10, 12]) { const n = i + d; if (n >= 0 && n < F.total && !filme[n]) { const im = filme[n] = new Image(); im.onload = () => { ultF = -1; }; im.src = F.src.replace("{n}", String(n + 1).padStart(4, "0")); } }
-    let k = -1; for (let d = 0; d < F.total && k < 0; d++) for (const n of [i - d, i + d]) if (filme[n]?.naturalWidth) { k = n; break; }
-    if (k < 0 || k === ultF) return;
-    const im = filme[k], w = telao.width = Math.round(innerWidth * Math.min(devicePixelRatio || 1, 1.5)), h = telao.height = Math.round(w * innerHeight / innerWidth);
-    const e = Math.max(w / im.naturalWidth, h / im.naturalHeight);
-    telao.getContext("2d").drawImage(im, (w - im.naturalWidth * e) / 2, (h - im.naturalHeight * e) / 2, im.naturalWidth * e, im.naturalHeight * e); ultF = k;
+  // Cada andar só carrega e toca quando está na tela. Com movimento reduzido ou economia de dados, fica a foto.
+  if (!reduzir && !navigator.connection?.saveData) {
+    const olho = new IntersectionObserver((vs) => vs.forEach(({ target: v, isIntersecting }) => {
+      if (!isIntersecting) return v.pause();
+      if (!v.src) v.src = v.dataset.src;
+      v.play().catch(() => {});
+    }), { rootMargin: "15% 0px" });
+    andares.forEach((v) => olho.observe(v));
   }
-  if (F.total) { telao.hidden = false; torre.hidden = true; torre.style.display = "none"; }
-  mapear(); new ResizeObserver(mapear).observe(document.body); addEventListener("resize", () => { mapear(); ultF = -1; });
+  mapear(); new ResizeObserver(mapear).observe(document.body); addEventListener("resize", mapear);
   if (reduzir) { addEventListener("scroll", descer, { passive: true }); addEventListener("load", descer); }
   const visivel = (el) => { const r = el.getBoundingClientRect(); return r.bottom > -100 && r.top < innerHeight + 100; };
   function ciclo() {
