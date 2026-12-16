@@ -170,6 +170,15 @@ section { scroll-margin-top: 0; }
 .pote { position: absolute; left: -9999px; } .form-status { min-height: 1.5em; font-weight: 600; } .form-status.falha { color: #ffd68a; } .contatos a { font-weight: 700; }
 
 /* ── rodapé ── */
+/* ── apoio e parceiros ── */
+.invisivel { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.apoios { background: #fff; padding: clamp(48px, 5vw, 88px) var(--margem); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: clamp(32px, 5vw, 96px); }
+.apoios h3 { font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--tinta-2); margin-bottom: 22px; }
+.apoios ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: clamp(24px, 3vw, 56px); align-items: center; }
+.apoios li { height: clamp(84px, 8vw, 118px); min-width: 0; }
+.apoios img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: left center; }
+.apoios-grupo--apoio li { height: clamp(100px, 10vw, 150px); }
+@media (max-width: 760px) { .apoios { grid-template-columns: minmax(0, 1fr); } .apoios ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } .apoios-grupo--apoio ul { grid-template-columns: minmax(0, 1fr); } .apoios-grupo--apoio li { height: 110px; } .apoios li { height: 72px; } }
 .rodape { background: var(--tinta); color: #c3ccd8; padding: clamp(56px, 6vw, 96px) var(--margem) 36px; display: grid; grid-template-columns: 2fr 1.4fr 1fr; gap: 40px; font-size: 17px; } .rodape strong, .rodape a { color: #fff; } .rodape :focus-visible { outline-color: #fff; }
 .rodape-marca { display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: center; --azul: #fff; --tinta: #fff; --aco: #0b0e14; } .rodape-marca .marca-simbolo { width: 66px; height: 59px; } .rodape-marca .marca-letras { width: 124px; height: 43px; } .rodape-marca p { grid-column: 1 / -1; } .rodape-ano { grid-column: 1 / -1; font-size: 15px; max-width: none; }
 .whats { position: fixed; right: 18px; bottom: 18px; z-index: 60; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; background: #128c4b; color: #fff; } .whats[hidden] { display: none; } .whats svg { width: 32px; }
