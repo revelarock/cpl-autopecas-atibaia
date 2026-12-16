@@ -116,11 +116,11 @@ section { scroll-margin-top: 0; }
 .esteira { --alt: max(46svh, 21.500vw); margin-top: auto; overflow: hidden; }
 .esteira-trilho { position: relative; width: calc(var(--alt) * 5.4545); will-change: transform; }
 .esteira img { width: 100%; max-width: none; height: auto; }
-.esteira ol { position: relative; height: 178px; margin-top: calc(var(--alt) * -.14); }
+.esteira ol { position: relative; height: 196px; margin-top: calc(var(--alt) * -.14); }
 .esteira li { position: absolute; left: calc(var(--x) - var(--alt) * .33); width: calc(var(--alt) * .92); max-width: 400px; }
 .esteira li h3 { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
 .esteira li b, .etiquetas b { font-stretch: 100%; } .esteira li b { display: grid; place-items: center; width: 34px; height: 34px; flex: none; border-radius: 50%; background: var(--tinta); color: #fff; font-size: 16px; }
-.esteira li p { font-size: 17px; line-height: 1.42; color: var(--tinta-2); }
+.esteira li p { font-size: 16px; line-height: 1.4; color: var(--tinta-2); }
 .elos-pe { padding: 0 var(--margem) clamp(18px, 3.5vh, 40px); font-weight: 600; max-width: none; }
 
 /* ── negócios ── */
@@ -190,12 +190,13 @@ section { scroll-margin-top: 0; }
   .momento--1 p { margin-top: .9em; }
   .momento--2 { bottom: auto; top: 88px; font-size: 19px; }
   .etiquetas { position: absolute; left: var(--margem); right: var(--margem); bottom: clamp(22px, 4svh, 40px); display: grid; gap: 9px; } .etiquetas li { position: static; transform: none !important; align-items: center; white-space: normal; } .etiquetas span { display: block; } .etiquetas strong { display: inline; margin-right: 8px; } .etiquetas b { width: 28px; height: 28px; font-size: 14px; }
-  .elos-cabeca { display: block; } .elos-cabeca p { margin-top: 12px; } .esteira { --alt: 40svh; } .esteira ol { height: 190px; } .esteira li { width: 300px; left: calc(var(--x) - var(--alt) * .42); } .elos-pe { font-size: 16px; line-height: 1.4; }
+  .elos-cabeca { display: block; } .elos-cabeca p { margin-top: 12px; } .esteira { --alt: 40svh; } .esteira ol { height: 200px; } .esteira li p { font-size: 15px; } .esteira li { width: min(300px, calc(var(--alt) * 1.02)); left: calc(var(--x) - var(--alt) * .42); } .elos-pe { font-size: 16px; line-height: 1.4; }
   .lados, .form { grid-template-columns: minmax(0, 1fr); } .rodape { grid-template-columns: 1fr; }
   .participar { background-image: none; } .marca-nome { display: none; }
   .mapa-vias { width: 100%; margin: 20px 0 0; overflow: hidden; } .junto { white-space: nowrap; } .mapa-nomes text { font-size: 42px; } .mapa-nomes .cidade { font-size: 78px; } .placa { transform-box: fill-box; transform-origin: center; transform: scale(1.75); } .via { stroke-width: 44; }
 }
-@media (max-height: 700px) and (min-width: 761px) { .elos-pe { display: none; } .esteira { --alt: 42svh; } }
+@media (max-height: 700px) and (min-width: 761px) { .esteira { --alt: 37svh; } }
+@media (max-height: 700px) and (max-width: 760px) { .elos-cabeca p { display: none; } }
 
 /* ── FUNDO EM DESCIDA: a fábrica em corte ─────────────────────────────── */
 html { background: #0a43ab; } body { background: none; }
